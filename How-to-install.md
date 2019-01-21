@@ -36,10 +36,12 @@ Ange (Användarnamn:) och (Lösen:) och tryck på "Logga in"
 
 (Steg-9)
 Tryck på "Registrera ankomst"
+
 ![FKV logivia main menu](https://i.imgur.com/9mrkWH2.png)
 
 (Steg-10)
 Om allt ser ut som på bilden längs ner då du lyckades med installation 
+
 ![FKV new scanner app](https://i.imgur.com/Qc1mbKt.png)
 
 
