@@ -1,5 +1,6 @@
 (Steg-1)
 Ladda ner [FraktkedjanScanner](https://github.com/alshfu86/FraktkedjanScaner/archive/master.zip)
+
 (Steg-2) 
 Expandera master.zip till önskade mapp 
 (Steg-3) 
