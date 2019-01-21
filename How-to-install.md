@@ -6,6 +6,7 @@ Expandera master.zip till önskade mapp
 
 (Steg-3) 
 Öppna Google-chrome 
+
 (Steg-4) 
 I url-rutan skriv chrome://extensions/
 
