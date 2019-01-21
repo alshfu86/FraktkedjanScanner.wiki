@@ -3,6 +3,7 @@ Ladda ner [FraktkedjanScanner](https://github.com/alshfu86/FraktkedjanScaner/arc
 
 (Steg-2) 
 Expandera master.zip till önskade mapp 
+
 (Steg-3) 
 Öppna Google-chrome 
 (Steg-4) 
