@@ -8,3 +8,5 @@ För GDL<br>
 ![Storel](https://i.imgur.com/CTZ0k8q.png)
 <br>För Electroscandia<br>
 ![Electroscandia](https://i.imgur.com/gI69QSG.png)
+<br> Om all gick bra infon rutan kommer att visa meddelande om att ankomst rapport var skickad<br>
+![rapport](https://i.imgur.com/VMGRo4h.png)
