@@ -8,7 +8,7 @@ information om gods - ej tillgänglig<br>
 filial eller special bil detektor - fins ej<br>
 ankomst rapport - fins ej<br>
 
-nya app
+Nya app
 ![new app](https://i.imgur.com/qaFgE4X.png)
 autosave - fins<br>
 autofocus för inmatning - fins<br>
