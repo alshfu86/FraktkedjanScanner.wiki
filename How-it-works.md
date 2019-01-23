@@ -1,6 +1,6 @@
 1) Jämföra med gamla app
 
-gamla app
+Gamla app
 ![old scanner app](https://i.imgur.com/mzuAIvJ.jpg)
 autosave - fins ej<br>
 autofocus för inmatning - fins ej<br>
